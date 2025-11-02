@@ -1,0 +1,22 @@
+services/
+├── orders/
+│   ├── src/
+│   │   ├── controllers/
+│   │   │   └── ordersController.js
+│   │   ├── services/
+│   │   │   └── ordersService.js
+│   │   ├── models/
+│   │   │   └── Order.js
+│   │   ├── routes/
+│   │   │   └── orders.js
+│   │   ├── app.js
+│   │   ├── config.js
+│   │   └── index.js
+│   ├── test/
+│   │   └── ordersService.test.js
+│   └── package.json
+│
+└── users/
+    ├── src/
+    │   └── index.js
+    └── package.json
